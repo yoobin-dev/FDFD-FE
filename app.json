@@ -1,7 +1,7 @@
 {
   "expo": {
-    "name": "fdfd-temp",
-    "slug": "fdfd-temp",
+    "name": "프다프다",
+    "slug": "fdfd",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
@@ -10,7 +10,7 @@
     "splash": {
       "image": "./assets/splash-icon.png",
       "resizeMode": "contain",
-      "backgroundColor": "#ffffff"
+      "backgroundColor": "#f0f4ff"
     },
     "ios": {
       "supportsTablet": true
